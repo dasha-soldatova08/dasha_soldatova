@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ткани и медиа — Нити Иванова</title>
+        <link rel="stylesheet" href="lib/normalize.css">
+        <link rel="stylesheet" href="lib/baguetteBox.min.css">
+        <link rel="stylesheet" href="style.css">
+        <script src="lib/baguetteBox.min.js" defer>
+        </script>
+        <script src="script.js" defer>
+        </script>
+    <link rel="icon" type="image/png" href="images/emblem.png">
+</head>
+    <body>
+        <header>
+            <div class="container header-inner">
+                <a class="logo" href="index.html"><img src="images/emblem.png" alt="" width="56" height="56" class="brand-emblem"><span class="brand-text">НИТИ ИВАНОВА<span class="desktop">Ткацкий станок и текстильное наследие</span>
+                    <span class="mobile">Текстильное наследие города</span>
+                </span></a>
+                <button class="menu" onclick="openMenu()" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+                <nav id="navigation">
+                    <a href="index.html">Главная</a>
+                    <a href="history.html">История</a>
+                    <a href="fabrics.html" class="active" aria-current="page">Ткани и медиа</a>
+                    <a href="gallery.html">Галерея</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="fabric-heading">
+                <div class="container">
+                    <p class="eyebrow">ТКАНИ И МЕДИА</p>
+                    <h1 class="desktop">Наследие в цвете и фактуре</h1>
+                    <h1 class="mobile">Цвет и фактура<br>ивановских тканей</h1>
+                    <div class="filters">
+                        <div>
+                            <button class="button filter active" onclick="filterFabrics('all',this)">Все ткани</button>
+                            <button class="button outline filter" onclick="filterFabrics('cotton',this)">Хлопок</button>
+                            <button class="button outline filter" onclick="filterFabrics('linen',this)">Лён</button>
+                        </div>
+                        <button class="button outline" id="favorite-count" onclick="filterFabrics('saved',this)">Избранное · 0</button>
+                    </div>
+                </div>
+            </section>
+            <section class="fabric-list">
+                <div class="container">
+                    <div class="cards">
+                        <article class="card" data-type="cotton" data-name="Ситец">
+                            <img src="images/chintz.jpg" alt="Ситец" width="380" height="190">
+                            <div>
+                                <h3>Ситец</h3>
+                                <p>Хлопок с набивным рисунком.<br>Лёгкий и дышащий материал.</p>
+                                <button class="save" data-save="Ситец" onclick="saveFabric('Ситец')">Сохранить</button>
+                            </div>
+                        </article>
+                        <article class="card" data-type="linen" data-name="Лён">
+                            <img src="images/linen.jpg" alt="Лён" width="380" height="190">
+                            <div>
+                                <h3>Лён</h3>
+                                <p>Натуральное волокно.<br>Выраженная фактура ткани.</p>
+                                <button class="save" data-save="Лён" onclick="saveFabric('Лён')">Сохранить</button>
+                            </div>
+                        </article>
+                        <article class="card" data-type="cotton" data-name="Сатин">
+                            <img src="images/satin.jpg" alt="Сатин" width="380" height="190">
+                            <div>
+                                <h3>Сатин</h3>
+                                <p>Атласное переплетение нитей.<br>Гладкая поверхность с блеском.</p>
+                                <button class="save" data-save="Сатин" onclick="saveFabric('Сатин')">Сохранить</button>
+                            </div>
+                        </article>
+                    </div>
+                    <p id="empty" hidden>В избранном пока нет тканей. Нажмите «Сохранить».</p>
+                </div>
+            </section>
+            <section class="compare">
+                <div class="container">
+                    <h2>Сравните материалы</h2>
+                    <p class="desktop">Характеристики зависят от состава и обработки конкретной ткани.</p>
+                    <p class="mobile">Прокрутите таблицу вправо →</p>
+                    <div class="table-scroll">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Ткань</th>
+                                    <th>Волокно / состав</th>
+                                    <th>Свойства</th>
+                                    <th>Где используют</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Ситец</td>
+                                    <td>Хлопок</td>
+                                    <td>Лёгкость, набивной рисунок</td>
+                                    <td>Одежда, домашний текстиль</td>
+                                </tr>
+                                <tr>
+                                    <td>Лён</td>
+                                    <td>Льняное волокно</td>
+                                    <td>Прочность, выраженная фактура</td>
+                                    <td>Одежда, столовое бельё</td>
+                                </tr>
+                                <tr>
+                                    <td>Сатин</td>
+                                    <td>Часто хлопок</td>
+                                    <td>Гладкость, характерный блеск</td>
+                                    <td>Постельное бельё, одежда</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="mobile table-note">Свойства зависят от состава<br>и обработки ткани.</p>
+                </div>
+            </section>
+            <section class="sound">
+                <div class="container sound-inner">
+                    <div>
+                        <h2 class="desktop">Звуки ткацкой мастерской</h2>
+                        <h2 class="mobile">Звуки мастерской</h2>
+                        <p class="desktop">Послушайте ритм работы ткацкого станка.</p>
+                        <p class="mobile">Послушайте ритм работы станка.</p>
+                        <a class="button outline" href="gallery.html#video">Фото и моё видео станка</a>
+                    </div>
+                    <div class="audio-box">
+                        <div class="audio-row">
+                            <button class="button" onclick="toggleAudio(this)">Пуск</button>
+                            <span id="audio-time">0:00</span>
+                            <input aria-label="Позиция аудио" id="audio-seek" type="range" min="0" max="100" value="0" oninput="seekAudio(this.value)">
+                            <button class="mute" onclick="muteAudio(this)">Звук</button>
+                        </div>
+                        <p>
+                            <a href="https://commons.wikimedia.org/wiki/File:WWS_Loom.ogg" target="_blank" rel="noopener" title="Work With Sounds / Konrad Gutkowski, Juilan Blaschke · CC BY 4.0 · перекодировано в MP3">Аудиозапись работы станка</a>
+                        </p>
+                        <audio id="audio" src="media/audio.mp3" preload="metadata">
+                        </audio>
+                    </div>
+                </div>
+            </section>
+            <section class="callout">
+                <div class="container">
+                    <h2 class="desktop">Хотите узнать больше о ткачестве?</h2>
+                    <h2 class="mobile">Остались вопросы?</h2>
+                    <a class="button" href="index.html#contact">Задать вопрос</a>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="container">
+                <div class="footer-row">
+                    <a class="footer-logo" href="index.html">НИТИ ИВАНОВА</a>
+                    <nav>
+                        <a href="index.html">Главная</a>
+                        <a href="history.html">История</a>
+                        <a href="fabrics.html">Ткани и медиа</a>
+                        <a href="gallery.html">Галерея</a>
+                    </nav>
+                </div>
+                <p class="desktop">26-ист-2 Солдатова Дарья</p>
+                <p class="mobile">26-ист-2 Солдатова Дарья</p>
+            </div>
+        </footer>
+        <dialog id="modal">
+            <button class="close" onclick="document.getElementById('modal').close()" aria-label="Закрыть">×</button>
+            <h2 id="modal-title">
+            </h2>
+            <p id="modal-text">
+            </p>
+        </dialog>
+    </body>
+</html>

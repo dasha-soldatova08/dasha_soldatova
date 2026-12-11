@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Главная — Нити Иванова</title>
+        <link rel="stylesheet" href="lib/normalize.css">
+        <link rel="stylesheet" href="lib/baguetteBox.min.css">
+        <link rel="stylesheet" href="style.css">
+        <script src="lib/baguetteBox.min.js" defer>
+        </script>
+        <script src="script.js" defer>
+        </script>
+    <link rel="icon" type="image/png" href="images/emblem.png">
+</head>
+    <body>
+        <header>
+            <div class="container header-inner">
+                <a class="logo" href="index.html"><img src="images/emblem.png" alt="" width="56" height="56" class="brand-emblem"><span class="brand-text">НИТИ ИВАНОВА<span class="desktop">Ткацкий станок и текстильное наследие</span>
+                    <span class="mobile">Текстильное наследие города</span>
+                </span></a>
+                <button class="menu" onclick="openMenu()" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+                <nav id="navigation">
+                    <a href="index.html" class="active" aria-current="page">Главная</a>
+                    <a href="history.html">История</a>
+                    <a href="fabrics.html">Ткани и медиа</a>
+                    <a href="gallery.html">Галерея</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="hero">
+                <img src="images/hero.jpg" alt="Деревянный ткацкий станок">
+                <div class="hero-panel">
+                </div>
+                <div class="container">
+                    <div class="hero-copy">
+                        <p class="eyebrow desktop">ТЕКСТИЛЬНОЕ НАСЛЕДИЕ ИВАНОВА</p>
+                        <p class="eyebrow mobile">ТЕКСТИЛЬНОЕ НАСЛЕДИЕ</p>
+                        <h1 class="desktop">Иваново — город,<br>сотканный из нитей</h1>
+                        <h1 class="mobile">Иваново — город,<br>сотканный<br>из нитей</h1>
+                        <p class="hero-description desktop">Узнайте, как переплетаются нити,<br>история города и мастерство ткачей.</p>
+                        <p class="hero-description mobile">История города, ткацкий станок<br>и ткани, которые нас окружают.</p>
+                        <div class="buttons">
+                            <a class="button" href="history.html">Узнать историю</a>
+                            <a class="button outline" href="fabrics.html">Ткани и медиа</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="about">
+                <div class="container about-inner">
+                    <div class="mobile">
+                        <p class="eyebrow">ОТ НИТИ К ПОЛОТНУ</p>
+                        <h2>Как работает<br>ткацкий станок</h2>
+                    </div>
+                    <img src="images/loom.jpg" alt="Ткацкий станок АТПР" width="565" height="285">
+                    <div class="about-copy">
+                        <p class="eyebrow desktop">УСТРОЙСТВО СТАНКА</p>
+                        <h2 class="desktop">От нити к полотну</h2>
+                        <p class="desktop">Основа и уток переплетаются, образуя ткань.<br>Познакомьтесь с главными узлами станка<br>и последовательностью ткацкого процесса.</p>
+                        <p class="mobile">Основа и уток переплетаются,<br>образуя ткань. Познакомьтесь<br>с устройством станка и этапами<br>ткацкого процесса.</p>
+                        <a class="button outline" href="history.html#model">
+                            <span class="desktop">Как работает станок</span>
+                            <span class="mobile">Рассмотреть устройство</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="collection">
+                <div class="container">
+                    <p class="eyebrow desktop">КОЛЛЕКЦИЯ ТКАНЕЙ</p>
+                    <h2 class="desktop">Разные нити — разный характер</h2>
+                    <h2 class="mobile">Ткани и их характер</h2>
+                    <p class="description desktop">От лёгкого ситца до плотного сатина: выберите материал и сравните его свойства.</p>
+                    <p class="description mobile">Сравнивайте материалы<br>и сохраняйте понравившиеся.</p>
+                    <div class="cards">
+                        <article class="card" data-type="cotton" data-name="Ситец">
+                            <img src="images/chintz.jpg" alt="Ситец" width="380" height="190">
+                            <div>
+                                <h3>Ситец</h3>
+                                <p>Хлопок с набивным рисунком.<br>Лёгкий и дышащий материал.</p>
+                                <button class="save" data-save="Ситец" onclick="saveFabric('Ситец')">Сохранить</button>
+                            </div>
+                        </article>
+                        <article class="card" data-type="linen" data-name="Лён">
+                            <img src="images/linen.jpg" alt="Лён" width="380" height="190">
+                            <div>
+                                <h3>Лён</h3>
+                                <p>
+                                    <span class="desktop">Натуральное растительное волокно.<br>Прочный и фактурный материал.</span>
+                                    <span class="mobile">Натуральное волокно.<br>Прочный и фактурный материал.</span>
+                                </p>
+                                <button class="save" data-save="Лён" onclick="saveFabric('Лён')">Сохранить</button>
+                            </div>
+                        </article>
+                        <article class="card" data-type="cotton" data-name="Сатин">
+                            <img src="images/satin.jpg" alt="Сатин" width="380" height="190">
+                            <div>
+                                <h3>Сатин</h3>
+                                <p>Гладкое переплетение.<br>Мягкая поверхность с блеском.</p>
+                                <button class="save" data-save="Сатин" onclick="saveFabric('Сатин')">Сохранить</button>
+                            </div>
+                        </article>
+                    </div>
+                    <a class="button outline collection-link" href="fabrics.html">
+                        <span class="desktop">Вся коллекция и сравнение</span>
+                        <span class="mobile">Перейти к коллекции</span>
+                    </a>
+                </div>
+            </section>
+            <section class="contact" id="contact">
+                <div class="container contact-inner">
+                    <div>
+                        <h2>Обратная связь</h2>
+                        <p class="desktop">Есть вопросы или предложения?<br>Напишите нам о ткацком наследии.</p>
+                        <p class="mobile">Есть вопросы о ткачестве?<br>Оставьте сообщение.</p>
+                    </div>
+                    <form onsubmit="return sendMessage(event)" novalidate>
+                        <div class="form-row">
+                            <label>Ваше имя<input name="name" placeholder="Например, Анна" autocomplete="given-name" required maxlength="80">
+                            </label>
+                            <label>Электронная почта<input type="email" name="email" placeholder="name@example.ru" autocomplete="email" required maxlength="150">
+                            </label>
+                        </div>
+                        <label>Сообщение<textarea name="message" placeholder="Что вы хотите узнать?" required maxlength="2000">
+                        </textarea>
+                    </label>
+                    <div class="form-actions">
+                        <button class="button light">Отправить сообщение</button>
+                        <small>Все три поля обязательны.</small>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-row">
+                <a class="footer-logo" href="index.html">НИТИ ИВАНОВА</a>
+                <nav>
+                    <a href="index.html">Главная</a>
+                    <a href="history.html">История</a>
+                    <a href="fabrics.html">Ткани и медиа</a>
+                    <a href="gallery.html">Галерея</a>
+                </nav>
+            </div>
+            <p class="desktop">26-ист-2 Солдатова Дарья</p>
+            <p class="mobile">26-ист-2 Солдатова Дарья</p>
+        </div>
+    </footer>
+    <dialog id="modal">
+        <button class="close" onclick="document.getElementById('modal').close()" aria-label="Закрыть">×</button>
+        <h2 id="modal-title">
+        </h2>
+        <p id="modal-text">
+        </p>
+    </dialog>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>История — Нити Иванова</title>
+        <link rel="stylesheet" href="lib/normalize.css">
+        <link rel="stylesheet" href="lib/baguetteBox.min.css">
+        <link rel="stylesheet" href="style.css">
+        <script src="lib/baguetteBox.min.js" defer>
+        </script>
+        <script src="script.js" defer>
+        </script>
+        <script type="module" src="lib/model-viewer.min.js">
+        </script>
+    <link rel="icon" type="image/png" href="images/emblem.png">
+</head>
+    <body>
+        <header>
+            <div class="container header-inner">
+                <a class="logo" href="index.html"><img src="images/emblem.png" alt="" width="56" height="56" class="brand-emblem"><span class="brand-text">НИТИ ИВАНОВА<span class="desktop">Ткацкий станок и текстильное наследие</span>
+                    <span class="mobile">Текстильное наследие города</span>
+                </span></a>
+                <button class="menu" onclick="openMenu()" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+                <nav id="navigation">
+                    <a href="index.html">Главная</a>
+                    <a href="history.html" class="active" aria-current="page">История</a>
+                    <a href="fabrics.html">Ткани и медиа</a>
+                    <a href="gallery.html">Галерея</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="history-hero">
+                <div class="container history-intro">
+                    <div>
+                        <p class="eyebrow">ИСТОРИЯ ГОРОДА</p>
+                        <h1>Нити, которые<br>связали Иваново</h1>
+                        <p class="description desktop">Ткацкое наследие — это не только станки.<br>Это труд мастеров, фабричные кварталы<br>и рисунки тканей, знакомые поколениям.</p>
+<p class="description mobile">Ткацкое наследие — это труд<br>мастеров, фабричные кварталы<br>и рисунки знакомых тканей.</p>
+                    <aside class="history-fact"><strong>1871</strong><p>Село Иваново и Вознесенский посад объединились в город Иваново-Вознесенск.</p>
+<a href="https://ivarh.ru/dokumenty-iyulya%3A-obrazovanie-goroda-ivanovo-voznesenska-168" target="_blank" rel="noopener">Из истории города ↗</a></aside>
+</div>
+                    <figure>
+                        <img src="images/history.jpg" alt="Историческая текстильная фабрика" width="570" height="350">
+                    </figure>
+                </div>
+            </section>
+            <section class="history-stages">
+                <div class="container">
+                    <h2 class="desktop">От мастерской к текстильному городу</h2>
+<h2 class="mobile">От мастерской<br>к текстильному городу</h2>
+                    <div class="stages">
+                        <article>
+                            <span>01</span>
+                            <h3>Ручное ткачество</h3>
+                            <p>Домашние мастерские,<br>пряжа и ручные станки.</p>
+                        </article>
+                        <article>
+                            <span>02</span>
+                            <h3>Фабричное производство</h3>
+                            <p>Развитие механизации<br>и текстильных предприятий.</p>
+                        </article>
+                        <article>
+                            <span>03</span>
+                            <h3>Наследие сегодня</h3>
+                            <p>Коллекции тканей, музеи<br>и сохранение ремесла.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="process">
+                <div class="container">
+                    <h2 class="desktop">Как нити превращаются в ткань</h2>
+<h2 class="mobile">Как нити становятся<br>тканью</h2>
+                    <p class="desktop">Последовательность ткацкого процесса</p>
+                    <ol>
+                        <li>
+                            <span>01</span>
+                            <h3>Подготовить пряжу</h3>
+                            <p>Нити проверяют и подготавливают к работе.</p>
+                        </li>
+                        <li>
+                            <span>02</span>
+                            <h3>Заправить основу</h3>
+                            <p>Продольные нити располагают на станке.</p>
+                        </li>
+                        <li>
+                            <span>03</span>
+                            <h3>Проложить уток</h3>
+                            <p>Поперечную нить проводят между нитями основы.</p>
+                        </li>
+                        <li>
+                            <span>04</span>
+                            <h3>Уплотнить полотно</h3>
+                            <p>Бердо прижимает уток; формируется готовая ткань.</p>
+                        </li>
+                    </ol>
+                </div>
+            </section>
+            <section class="model" id="model">
+                <div class="container model-inner model-gallery">
+                    <h2 class="mobile">3D-модель станка</h2>
+                    <img src="images/loom.jpg" alt="Устройство ткацкого станка" width="580" height="300">
+                    <div>
+                        <h2 class="desktop">3D-модель и устройство</h2>
+                        <ul>
+                            <li>Основа — продольные нити ткани.</li>
+                            <li>Уток — поперечная нить.</li>
+                            <li>Ремизки разделяют нити основы.</li>
+                            <li>Бердо прибивает уток к полотну.</li>
+                        </ul>
+                        <div class="buttons">
+                            <a class="button outline model-photo" href="#model-view" onclick="openModel(event)">Открыть 3D-модель</a>
+                            <a class="button outline" href="gallery.html#video">Видео работы</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="callout history-callout">
+                <div class="container">
+                    <h2>Продолжите знакомство с тканями</h2>
+                    <a class="button" href="fabrics.html">К коллекции</a>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="container">
+                <div class="footer-row">
+                    <a class="footer-logo" href="index.html">НИТИ ИВАНОВА</a>
+                    <nav>
+                        <a href="index.html">Главная</a>
+                        <a href="history.html">История</a>
+                        <a href="fabrics.html">Ткани и медиа</a>
+                        <a href="gallery.html">Галерея</a>
+                    </nav>
+                </div>
+                <p class="desktop">26-ист-2 Солдатова Дарья</p>
+                <p class="mobile">26-ист-2 Солдатова Дарья</p>
+            </div>
+        </footer>
+        <dialog id="modal">
+            <button class="close" onclick="document.getElementById('modal').close()" aria-label="Закрыть">×</button>
+            <h2 id="modal-title">
+            </h2>
+            <p id="modal-text">
+            </p>
+        </dialog>
+        <dialog id="model-view">
+            <button class="close" onclick="document.getElementById('model-view').close()" aria-label="Закрыть модель">×</button>
+            <h2>3D-модель ткацкого станка</h2>
+            <p>Вращение и масштабирование модели</p>
+            <model-viewer id="model-object" camera-controls touch-action="pan-y" shadow-intensity="1" alt="Моя 3D-модель ткацкого станка" camera-orbit="45deg 75deg auto">
+            </model-viewer>
+            <a href="#model" class="button outline" onclick="document.getElementById('model-view').close()">Вернуться к устройству</a>
+        </dialog>
+    </body>
+</html>

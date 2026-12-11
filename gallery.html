@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Галерея — Нити Иванова</title>
+        <link rel="stylesheet" href="lib/normalize.css">
+        <link rel="stylesheet" href="lib/baguetteBox.min.css">
+        <link rel="stylesheet" href="style.css">
+        <script src="lib/baguetteBox.min.js" defer>
+        </script>
+        <script src="script.js" defer>
+        </script>
+    <link rel="icon" type="image/png" href="images/emblem.png">
+</head>
+    <body>
+        <header>
+            <div class="container header-inner">
+                <a class="logo" href="index.html"><img src="images/emblem.png" alt="" width="56" height="56" class="brand-emblem"><span class="brand-text">НИТИ ИВАНОВА<span class="desktop">Ткацкий станок и текстильное наследие</span>
+                    <span class="mobile">Текстильное наследие города</span>
+                </span></a>
+                <button class="menu" onclick="openMenu()" aria-expanded="false" aria-controls="navigation" aria-label="Открыть меню"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+                <nav id="navigation">
+                    <a href="index.html">Главная</a>
+                    <a href="history.html">История</a>
+                    <a href="fabrics.html">Ткани и медиа</a>
+                    <a href="gallery.html" class="active" aria-current="page">Галерея</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="gallery-heading">
+                <div class="container">
+                    <p class="eyebrow">ГАЛЕРЕЯ</p>
+                    <h1 class="desktop">Фотографии и моё видео станка</h1>
+<h1 class="mobile">Фотографии<br>и моё видео станка</h1>
+                    <p class="desktop gallery-description">Мой ткацкий станок и музейная комната в Blender.</p>
+<p class="mobile gallery-description">Мой ткацкий станок и музейная комната в Blender.</p>
+                </div>
+            </section>
+            <section class="photos">
+                <div class="container photo-grid">
+                    <figure>
+                        <a href="images/gallery/loom-front.jpg" data-caption="Станок — вид спереди">
+                            <img src="images/gallery/loom-front.jpg" alt="Станок — вид спереди — моя работа в Blender" width="380" height="224">
+                        </a>
+                        <figcaption>Станок — вид спереди</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/gallery/museum-view.jpg" data-caption="Станок в экспозиции">
+                            <img src="images/gallery/museum-view.jpg" alt="Станок в экспозиции — моя работа в Blender" width="380" height="224">
+                        </a>
+                        <figcaption>Станок в экспозиции</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/gallery/loom-exhibition.jpg" data-caption="Станок и витрины">
+                            <img src="images/gallery/loom-exhibition.jpg" alt="Станок и витрины — моя работа в Blender" width="380" height="224">
+                        </a>
+                        <figcaption>Станок и витрины</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/gallery/loom-side.jpg" data-caption="Боковая часть станка">
+                            <img src="images/gallery/loom-side.jpg" alt="Боковая часть станка — моя работа в Blender" width="380" height="224">
+                        </a>
+                        <figcaption>Боковая часть станка</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/gallery/loom-cloth.jpg" data-caption="Нити основы и полотно">
+                            <img src="images/gallery/loom-cloth.jpg" alt="Нити основы и полотно — моя работа в Blender" width="380" height="224">
+                        </a>
+                        <figcaption>Нити основы и полотно</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/gallery/loom-label.jpg" data-caption="Станок с музейной табличкой">
+                            <img src="images/gallery/loom-label.jpg" alt="Станок с музейной табличкой — моя работа в Blender" width="380" height="224">
+                        </a>
+                        <figcaption>Станок с музейной табличкой</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section class="video-section" id="video">
+                <div class="container">
+                    <h2>Моё видео станка</h2>
+                    <p class="desktop video-description">Анимация музейной комнаты с ткацким станком в Blender</p>
+<p class="mobile video-description">Анимация музейной комнаты<br>в Blender</p>
+                    <div class="video-wrap">
+                        <video id="loom-video" controls preload="none" poster="images/gallery/loom-front.jpg" src="media/stanok.mp4">
+                        </video>
+                        <button class="button video-start" onclick="playVideo(this)">Смотреть</button>
+                    </div>
+                    <p class="video-caption">Ткацкий станок в музейной экспозиции</p>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="container">
+                <div class="footer-row">
+                    <a class="footer-logo" href="index.html">НИТИ ИВАНОВА</a>
+                    <nav>
+                        <a href="index.html">Главная</a>
+                        <a href="history.html">История</a>
+                        <a href="fabrics.html">Ткани и медиа</a>
+                        <a href="gallery.html">Галерея</a>
+                    </nav>
+                </div>
+                <p class="desktop">26-ист-2 Солдатова Дарья</p>
+                <p class="mobile">26-ист-2 Солдатова Дарья</p>
+            </div>
+        </footer>
+        <dialog id="modal">
+            <button class="close" onclick="document.getElementById('modal').close()" aria-label="Закрыть">×</button>
+            <h2 id="modal-title">
+            </h2>
+            <p id="modal-text">
+            </p>
+        </dialog>
+    </body>
+</html>
